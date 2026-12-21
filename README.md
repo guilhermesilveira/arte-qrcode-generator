@@ -1,5 +1,20 @@
-This project is an experimental QR code generator that tries to blend a QR code into a target image. It uses Python with PIL, OpenCV, and the qrcode library.
+# arte-qrcode-generator
 
-The script generates a QR code for a given URI, divides the target image into blocks, and adjusts brightness per block to align with QR code requirements. The folder also includes setup notes and GUI snapshots.
+An experimental QR code generator that tries to blend a QR code into a target image using Python with PIL, OpenCV, and `qrcode`.
 
-The naming suggests the experiment did not fully succeed, but it remains a reference implementation for image-based QR styling.
+The script generates a QR code for a given URI, divides a square target image (`input.jpg`) into blocks, and adjusts brightness per block to align with QR code modules.
+
+## Usage
+
+```bash
+bash setup.sh
+source venv/bin/activate
+# Place a square image named input.jpg in the project root
+python main.py
+```
+
+The experiment did not fully succeed in every run, but it remains a reference implementation for image-based QR styling.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

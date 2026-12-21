@@ -36,7 +36,7 @@ def get_blocks(dots_count):
 
 # Parameters
 uri = "http://guilhermesilveira.org"  # Replace with your target URI
-target_image_path = "gui.jpg"
+target_image_path = "input.jpg"  # Place your square input image here
 
 FACTOR_RANGE = 0.5
 BOX_SIZE = 10
